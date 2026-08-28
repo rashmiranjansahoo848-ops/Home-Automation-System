@@ -1,0 +1,16 @@
+Required Software and Libraries
+
+Arduino IDE
+
+ESP32 Board Package:
+ESP32 by Espressif Systems
+
+Built-in ESP32 Libraries:
+- WiFi
+- WebServer
+
+Board Manager URL:
+https://espressif.github.io/arduino-esp32/package_esp32_index.json
+
+Recommended Board:
+ESP32 Dev Module
